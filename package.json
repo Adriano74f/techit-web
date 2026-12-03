@@ -1,0 +1,17 @@
+{
+  "name": "techit-web",
+  "version": "1.0.0",
+  "description": "Site vitrine Tech IT relié à Azure SQL Database (TP final Azure)",
+  "private": true,
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "mssql": "^11.0.1"
+  }
+}
