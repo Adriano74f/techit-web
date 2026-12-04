@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tech IT – Infogérance, migration cloud et cybersécurité</title>
+<meta name="description" content="Tech IT accompagne les PME : infogérance, migration vers Microsoft Azure et cybersécurité.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2314213D'/%3E%3Ccircle cx='9' cy='16' r='3' fill='%23fff'/%3E%3Ccircle cx='23' cy='16' r='3' fill='%23E4572E'/%3E%3Cpath d='M12 16h8' stroke='%23fff' stroke-width='2'/%3E%3C/svg%3E">
+</head>
+<body>
+<a class="skip" href="#contenu">Aller au contenu</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/" aria-label="Tech IT, accueil">
+      <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7"/><circle cx="9" cy="16" r="3"/><circle class="brand-dot" cx="23" cy="16" r="3"/><path d="M12 16h8"/></svg>
+      Tech IT
+    </a>
+    <nav class="nav" aria-label="Navigation principale">
+      <a href="#services">Services</a>
+      <a href="#clients">Clients</a>
+      <a href="#infrastructure">Infrastructure</a>
+    </nav>
+    <p class="status" id="status" role="status" aria-live="polite"><span class="status-led"></span><span class="status-text">Vérification de la base…</span></p>
+  </div>
+</header>
+
+<main id="contenu">
+  <!-- Héros : le trajet réel de la requête du visiteur -->
+  <section class="hero wrap" aria-labelledby="hero-titre">
+    <div class="hero-copy">
+      <h1 id="hero-titre">Votre informatique tourne. La nôtre aussi, sur Azure.</h1>
+      <p class="lead">Tech IT gère l'infogérance, la migration cloud et la sécurité des PME. Ce site est hébergé sur l'infrastructure que nous avons migrée : votre visite vient de la traverser.</p>
+      <div class="actions">
+        <a class="btn btn-primary" href="#clients">Consulter l'annuaire clients</a>
+        <a class="btn btn-ghost" href="#infrastructure">Voir l'architecture</a>
+      </div>
+    </div>
+
+    <figure class="trace" aria-labelledby="trace-legende">
+      <ol class="trace-path">
+        <li class="node">
+          <span class="node-dot"></span>
+          <span class="node-name">Votre navigateur</span>
+          <span class="node-meta mono">HTTPS</span>
+        </li>
+        <li class="node">
+          <span class="node-dot"></span>
+          <span class="node-name">App Service</span>
+          <span class="node-meta mono" data-fill="app">app-techit-web-af</span>
+          <span class="node-meta" data-fill="region">Sweden Central</span>
+        </li>
+        <li class="node">
+          <span class="node-dot"></span>
+          <span class="node-name">Azure SQL</span>
+          <span class="node-meta mono" data-fill="db">sqldb-techit-clients</span>
+        </li>
+      </ol>
+      <div class="trace-line" aria-hidden="true"><span class="packet"></span></div>
+      <dl class="trace-readout">
+        <div><dt>Aller-retour complet</dt><dd class="mono" data-fill="rtt">…</dd></div>
+        <div><dt>Requête SQL</dt><dd class="mono" data-fill="dbMs">…</dd></div>
+      </dl>
+      <figcaption id="trace-legende">Mesuré à l'instant, pour votre visite.</figcaption>
+    </figure>
+  </section>
+
+  <section class="facts wrap" aria-label="Données de la base clients">
+    <p><strong data-fill="clients">–</strong> clients</p>
+    <p><strong data-fill="entreprises">–</strong> entreprises</p>
+    <p><strong data-fill="produits">–</strong> produits au catalogue</p>
+    <p><strong data-fill="commandes">–</strong> commandes</p>
+    <p class="facts-note">Lus en direct dans Azure SQL Database.</p>
+  </section>
+
+  <!-- Services : chaque offre est prouvée par ce projet -->
+  <section class="services wrap" id="services" aria-labelledby="services-titre">
+    <h2 id="services-titre">Ce que nous faisons</h2>
+    <div class="service">
+      <h3>Infogérance</h3>
+      <p>Nous surveillons vos serveurs et vos applications, et nous intervenons avant que vos utilisateurs ne voient la panne.</p>
+      <p class="proof"><span>Sur ce site :</span> un tableau de bord Azure Monitor et deux alertes e-mail, testées en conditions réelles.</p>
+    </div>
+    <div class="service">
+      <h3>Migration cloud</h3>
+      <p>Nous déplaçons vos serveurs, vos bases et vos sites vers Microsoft Azure, sans interruption de service ni coûts cachés.</p>
+      <p class="proof"><span>Sur ce site :</span> App Service et Azure SQL en offres gratuites, déployés automatiquement depuis GitHub.</p>
+    </div>
+    <div class="service">
+      <h3>Cybersécurité</h3>
+      <p>Nous segmentons vos réseaux et n'ouvrons que les accès strictement nécessaires.</p>
+      <p class="proof"><span>Sur ce site :</span> serveurs internes sans IP publique, base accessible uniquement au sous-réseau privé et à l'application.</p>
+    </div>
+  </section>
+
+  <!-- Annuaire clients alimenté par l'API -->
+  <section class="clients" id="clients" aria-labelledby="clients-titre">
+    <div class="wrap">
+      <div class="clients-head">
+        <h2 id="clients-titre">Annuaire clients</h2>
+        <label class="search">
+          <span class="visually-hidden">Rechercher un client</span>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+          <input id="q" type="search" placeholder="Rechercher une entreprise ou un contact" autocomplete="off">
+        </label>
+      </div>
+      <p class="clients-count" id="count" aria-live="polite"></p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th scope="col">Entreprise</th><th scope="col">Contact</th><th scope="col">Téléphone</th></tr></thead>
+          <tbody id="rows"></tbody>
+        </table>
+      </div>
+      <p class="clients-msg" id="msg" role="status"></p>
+      <button class="btn btn-ghost more" id="more" type="button" hidden>Afficher 12 clients de plus</button>
+    </div>
+  </section>
+
+  <!-- Architecture : comment ce site fonctionne -->
+  <section class="infra wrap" id="infrastructure" aria-labelledby="infra-titre">
+    <h2 id="infra-titre">Comment ce site fonctionne</h2>
+    <p class="infra-intro">Une architecture segmentée dans un seul groupe de ressources, en région Sweden Central.</p>
+    <div class="diagram">
+      <div class="d-col">
+        <div class="d-box d-ext"><h3>Internet</h3><p>Visiteurs en HTTPS</p></div>
+        <div class="d-arrow" aria-hidden="true"></div>
+        <div class="d-box d-app"><h3>App Service F1</h3><p>Node.js sur Linux, déployé par GitHub Actions à chaque push</p></div>
+        <div class="d-arrow" aria-hidden="true"></div>
+        <div class="d-box d-db"><h3>Azure SQL Database</h3><p>Pare-feu : IP sortantes de l'application et sous-réseau privé uniquement</p></div>
+      </div>
+      <div class="d-vnet">
+        <h3>Réseau virtuel <span class="mono">10.0.0.0/16</span></h3>
+        <div class="d-subnets">
+          <div class="d-subnet">
+            <h4>snet-public <span class="mono">10.0.1.0/24</span></h4>
+            <p>Réservé aux ressources exposées. SSH autorisé depuis l'IP de l'administrateur seulement.</p>
+          </div>
+          <div class="d-subnet d-private">
+            <h4>snet-private <span class="mono">10.0.2.0/24</span></h4>
+            <ul>
+              <li>vm-techit-int01 <span class="mono">10.0.2.4</span></li>
+              <li>vm-techit-int02 <span class="mono">10.0.2.5</span></li>
+            </ul>
+            <p>Aucune IP publique. Point de terminaison vers Azure SQL. Le reste du réseau est refusé.</p>
+          </div>
+        </div>
+        <p class="d-admin">Administration par Azure Bastion et la console série, sans aucun port ouvert sur Internet.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <p><strong>Tech IT</strong>, entreprise fictive du projet de fin de module Cloud Computing, réalisé par Adriano Ferreira Da Silva en 2026. Données d'exemple AdventureWorksLT.</p>
+    <p><a href="https://github.com/Adriano74f/techit-web">Code source sur GitHub</a> <a href="/health">État de la base</a></p>
+  </div>
+</footer>
+
+<script src="/app.js" defer></script>
+</body>
+</html>
